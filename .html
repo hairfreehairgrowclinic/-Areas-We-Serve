@@ -1,0 +1,110 @@
+<style>
+    .hf-section {
+        background: #142c5c !important;
+        color: white;
+        padding: 50px 20px;
+        font-family: 'Poppins', sans-serif;
+    }
+    .hf-section h2 {
+        text-align: center;
+        font-weight: 400;
+        font-size: 32px !important;
+        margin-bottom: 50px;
+        color: #ffffff !important;
+    }
+    .hf-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+    .hf-card {
+        background: rgba(255,255,255,0.05);
+        border: 2px solid #006a4e; /* Bangladesh Green */
+        border-radius: 18px;
+        padding: 25px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        transition: all 0.4s ease;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        position: relative;
+        overflow: hidden;
+    }
+    .hf-card::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(0,106,78,0.2) 0%, transparent 70%);
+        transform: rotate(25deg);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+    }
+    .hf-card:hover::before {
+        opacity: 1;
+    }
+    .hf-card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+    .hf-card h3 {
+        margin: 0 0 10px;
+        color: #ffffff !important;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
+    .hf-card p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: rgba(255,255,255,0.95) !important;
+    }
+</style>
+
+<div class="hf-section">
+    <h2>Hair Transplant & Hair Care in Bangladesh – Areas We Serve</h2>
+
+    <div class="hf-grid">
+        <div class="hf-card">
+            <h3>Dhaka</h3>
+            <p>Our main clinic in Dhaka is right in the heart of the city. This is where most of our patients come for world-class hair transplants, PRP treatments, and other advanced hair care. It is modern, comfortable, and run by a team who truly care about giving you the best results possible.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Chattogram</h3>
+            <p>In Chattogram, our clinic brings the same level of expertise you would expect from a big city center. People here love us for our friendly team, high-precision transplant work, and the extra attention we give after the procedure to make sure your results last.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Sylhet</h3>
+            <p>We do not yet have a clinic in Sylhet, but people from here regularly make the trip to Dhaka or Chattogram for one reason: the results. Sylhet clients tell us it is worth the travel because they want the most natural-looking hair restoration they can get.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Rajshahi</h3>
+            <p>From Rajshahi, we welcome clients who want a smooth, step-by-step process for restoring their hair. We often start with an online consultation and then arrange a visit that fits their schedule.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Khulna</h3>
+            <p>Our Khulna clients come to us for advanced techniques and natural-looking results. Many say they appreciate how we guide them through every stage from planning to recovery so they feel confident and informed.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Barisal</h3>
+            <p>Barisal residents often start with a virtual consultation and then visit one of our main clinics for the procedure. We make sure every part of the journey, from travel to aftercare, is simple and stress-free.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Rangpur</h3>
+            <p>Clients from Rangpur trust us for expert diagnosis and practical treatment plans. We help them choose the right option whether it is a transplant, PRP therapy, or preventive care.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Cumilla</h3>
+            <p>Many Cumilla patients choose our minimally invasive FUE procedures for quick recovery and natural results without unnecessary downtime.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Mymensingh</h3>
+            <p>In Mymensingh, we are known for working closely with clients to find the best solution for their hair loss. From prevention to full restoration, we make the process clear and comfortable.</p>
+        </div>
+        <div class="hf-card">
+            <h3>Across Bangladesh</h3>
+            <p>Wherever you live, our team is here to help. With clinics in Dhaka and Chattogram, plus virtual consultations nationwide, we make expert hair care accessible to everyone.</p>
+        </div>
+    </div>
+</div>
